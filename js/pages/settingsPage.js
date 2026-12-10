@@ -5,7 +5,6 @@
 import { APP_CONFIG } from '../config/appConfig.js';
 import { speechEngine } from '../audio/speechEngine.js';
 import { soundEffects } from '../audio/soundEffects.js';
-import { loadPronunciationAudit } from '../data/wordRepository.js';
 import {
   saveState,
   buildExportPayload,
@@ -15,7 +14,6 @@ import {
 import { escapeHtml, formatShortDate } from '../components/uiUtils.js';
 
 export async function renderSettingsPage(container, { state, applySettings, onStateReplaced, navigate }) {
-  const audit = await loadPronunciationAudit();
   let pendingImport = null; // { data, preview }
   let importError = null;
   let importSuccess = null;
@@ -60,24 +58,6 @@ export async function renderSettingsPage(container, { state, applySettings, onSt
             <span><strong>Sons de feedback courts</strong> (indépendants de la voix, jamais de musique automatique)</span>
             <input type="checkbox" id="set-sfx" ${s.soundEffects ? 'checked' : ''} />
           </label>
-
-          ${audit ? `
-            <details style="margin-top:var(--space-3);">
-              <summary style="cursor:pointer;font-weight:700;font-size:var(--text-sm);">
-                Audit de prononciation (${audit.loanwordsToVerifyAudio.length} emprunts culinaires à vérifier humainement)
-              </summary>
-              <p style="font-size:var(--text-xs);margin:8px 0;">
-                ${escapeHtml(audit.note)}
-              </p>
-              <div style="max-height:180px;overflow-y:auto;padding:8px;border:1px solid var(--color-mint);border-radius:10px;font-size:var(--text-xs);">
-                ${audit.loanwordsToVerifyAudio.map((item) => `
-                  <button type="button" class="btn btn-sm btn-ghost" data-audit-speak="${escapeHtml(item.mot)}" style="margin:2px;min-height:30px;padding:2px 8px;">
-                    🔊 ${escapeHtml(item.mot)} (${item.niveau})
-                  </button>
-                `).join('')}
-              </div>
-            </details>
-          ` : ''}
         </div>
 
         <!-- Accessibilité & Clavier -->
@@ -166,9 +146,6 @@ export async function renderSettingsPage(container, { state, applySettings, onSt
     });
     container.querySelector('#btn-test-spell')?.addEventListener('click', () => {
       speechEngine.spellWord('œuf');
-    });
-    container.querySelectorAll('[data-audit-speak]').forEach((btn) => {
-      btn.addEventListener('click', () => speechEngine.speakWord(btn.getAttribute('data-audit-speak')));
     });
 
     const bindToggle = (id, key, extra) => {
