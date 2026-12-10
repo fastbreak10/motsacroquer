@@ -1,0 +1,1008 @@
+{
+  "edition": "2026-2027",
+  "niveau": "CE1",
+  "slug": "ce1",
+  "sourcePdf": "referentiel-officiel.pdf",
+  "mots": [
+    {
+      "id": "2026-2027-ce1-001",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 1,
+      "mot": "flan",
+      "nature": "nom masculin",
+      "definition": "Dessert pris à base de lait et d'œufs."
+    },
+    {
+      "id": "2026-2027-ce1-002",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 2,
+      "mot": "pois",
+      "nature": "nom masculin",
+      "definition": "Petite graine ronde d'une plante potagère."
+    },
+    {
+      "id": "2026-2027-ce1-003",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 3,
+      "mot": "figue",
+      "nature": "nom féminin",
+      "definition": "Fruit doux contenant de nombreuses graines."
+    },
+    {
+      "id": "2026-2027-ce1-004",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 4,
+      "mot": "prune",
+      "nature": "nom féminin",
+      "definition": "Fruit à noyau du prunier."
+    },
+    {
+      "id": "2026-2027-ce1-005",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 5,
+      "mot": "dinde",
+      "nature": "nom féminin",
+      "definition": "Volaille élevée pour sa viande."
+    },
+    {
+      "id": "2026-2027-ce1-006",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 6,
+      "mot": "lapin",
+      "nature": "nom masculin",
+      "definition": "Petit mammifère élevé pour sa viande."
+    },
+    {
+      "id": "2026-2027-ce1-007",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 7,
+      "mot": "bacon",
+      "nature": "nom masculin",
+      "definition": "Tranche de porc salée ou fumée."
+    },
+    {
+      "id": "2026-2027-ce1-008",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 8,
+      "mot": "moule",
+      "nature": "nom féminin",
+      "definition": "Récipient qui donne sa forme à une préparation."
+    },
+    {
+      "id": "2026-2027-ce1-009",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 9,
+      "mot": "peler",
+      "nature": "verbe",
+      "definition": "Enlever la peau d'un aliment."
+    },
+    {
+      "id": "2026-2027-ce1-010",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 10,
+      "mot": "frire",
+      "nature": "verbe",
+      "definition": "Cuire dans une matière grasse chaude."
+    },
+    {
+      "id": "2026-2027-ce1-011",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 11,
+      "mot": "acide",
+      "nature": "adjectif",
+      "definition": "Qui a une saveur aigre."
+    },
+    {
+      "id": "2026-2027-ce1-012",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 12,
+      "mot": "mûre",
+      "nature": "nom féminin",
+      "definition": "Fruit du mûrier ou de la ronce, formé de petits grains serrés qui deviennent habituellement foncés à maturité."
+    },
+    {
+      "id": "2026-2027-ce1-013",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 13,
+      "mot": "pavé",
+      "nature": "nom masculin",
+      "definition": "Morceau épais de viande ou d'un autre aliment."
+    },
+    {
+      "id": "2026-2027-ce1-014",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 14,
+      "mot": "veau",
+      "nature": "nom masculin",
+      "definition": "Viande provenant d'un jeune bovin."
+    },
+    {
+      "id": "2026-2027-ce1-015",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 15,
+      "mot": "peser",
+      "nature": "verbe",
+      "definition": "Déterminer la masse d'un ingrédient."
+    },
+    {
+      "id": "2026-2027-ce1-016",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 16,
+      "mot": "doser",
+      "nature": "verbe",
+      "definition": "Mesurer une quantité précise."
+    },
+    {
+      "id": "2026-2027-ce1-017",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 17,
+      "mot": "radis",
+      "nature": "nom masculin",
+      "definition": "Petite racine croquante au goût piquant."
+    },
+    {
+      "id": "2026-2027-ce1-018",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 18,
+      "mot": "sirop",
+      "nature": "nom masculin",
+      "definition": "Liquide épais contenant beaucoup de sucre."
+    },
+    {
+      "id": "2026-2027-ce1-019",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 19,
+      "mot": "truite",
+      "nature": "nom féminin",
+      "definition": "Poisson d'eau douce à chair délicate."
+    },
+    {
+      "id": "2026-2027-ce1-020",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 20,
+      "mot": "mouton",
+      "nature": "nom masculin",
+      "definition": "Animal élevé notamment pour sa viande."
+    },
+    {
+      "id": "2026-2027-ce1-021",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 21,
+      "mot": "poivre",
+      "nature": "nom masculin",
+      "definition": "Épice obtenue à partir de baies séchées."
+    },
+    {
+      "id": "2026-2027-ce1-022",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 22,
+      "mot": "persil",
+      "nature": "nom masculin",
+      "definition": "Herbe aromatique à feuilles découpées."
+    },
+    {
+      "id": "2026-2027-ce1-023",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 23,
+      "mot": "levure",
+      "nature": "nom féminin",
+      "definition": "Organisme ou poudre qui fait lever une pâte."
+    },
+    {
+      "id": "2026-2027-ce1-024",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 24,
+      "mot": "remuer",
+      "nature": "verbe",
+      "definition": "Agiter un mélange avec un ustensile."
+    },
+    {
+      "id": "2026-2027-ce1-025",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 1,
+      "numero": 25,
+      "mot": "verser",
+      "nature": "verbe",
+      "definition": "Faire couler un liquide dans un récipient."
+    },
+    {
+      "id": "2026-2027-ce1-026",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 26,
+      "mot": "rouler",
+      "nature": "verbe",
+      "definition": "Faire tourner ou former un rouleau."
+    },
+    {
+      "id": "2026-2027-ce1-027",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 27,
+      "mot": "servir",
+      "nature": "verbe",
+      "definition": "Présenter un plat pour être consommé."
+    },
+    {
+      "id": "2026-2027-ce1-028",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 28,
+      "mot": "avaler",
+      "nature": "verbe",
+      "definition": "Faire passer de la bouche à l’estomac par la gorge."
+    },
+    {
+      "id": "2026-2027-ce1-029",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 29,
+      "mot": "tendre",
+      "nature": "adjectif",
+      "definition": "Qui se coupe ou se mâche facilement."
+    },
+    {
+      "id": "2026-2027-ce1-030",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 30,
+      "mot": "gaufre",
+      "nature": "nom féminin",
+      "definition": "Pâtisserie cuite dans un moule quadrillé."
+    },
+    {
+      "id": "2026-2027-ce1-031",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 31,
+      "mot": "gratin",
+      "nature": "nom masculin",
+      "definition": "Plat recouvert d'une croûte dorée au four."
+    },
+    {
+      "id": "2026-2027-ce1-032",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 32,
+      "mot": "potage",
+      "nature": "nom masculin",
+      "definition": "Préparation liquide à base de légumes ou d’autres aliments cuits."
+    },
+    {
+      "id": "2026-2027-ce1-033",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 33,
+      "mot": "mangue",
+      "nature": "nom féminin",
+      "definition": "Fruit tropical à chair orangée."
+    },
+    {
+      "id": "2026-2027-ce1-034",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 34,
+      "mot": "amande",
+      "nature": "nom féminin",
+      "definition": "Fruit à coque de l'amandier."
+    },
+    {
+      "id": "2026-2027-ce1-035",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 35,
+      "mot": "huile",
+      "nature": "nom féminin",
+      "definition": "Matière grasse liquide utilisée en cuisine."
+    },
+    {
+      "id": "2026-2027-ce1-036",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 36,
+      "mot": "herbe",
+      "nature": "nom féminin",
+      "definition": "Plante dont les feuilles parfument un mets."
+    },
+    {
+      "id": "2026-2027-ce1-037",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 37,
+      "mot": "maïs",
+      "nature": "nom masculin",
+      "definition": "Céréale dont les grains poussent sur de gros épis."
+    },
+    {
+      "id": "2026-2027-ce1-038",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 38,
+      "mot": "pâton",
+      "nature": "nom masculin",
+      "definition": "Morceau de pâte destiné à être façonné."
+    },
+    {
+      "id": "2026-2027-ce1-039",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 39,
+      "mot": "épice",
+      "nature": "nom féminin",
+      "definition": "Substance végétale parfumant les plats."
+    },
+    {
+      "id": "2026-2027-ce1-040",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 40,
+      "mot": "rôtir",
+      "nature": "verbe",
+      "definition": "Cuire à la chaleur pour faire dorer."
+    },
+    {
+      "id": "2026-2027-ce1-041",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 41,
+      "mot": "tiède",
+      "nature": "adjectif",
+      "definition": "Légèrement chaud."
+    },
+    {
+      "id": "2026-2027-ce1-042",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 42,
+      "mot": "crêpe",
+      "nature": "nom féminin",
+      "definition": "Fine galette de pâte cuite dans une poêle."
+    },
+    {
+      "id": "2026-2027-ce1-043",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 43,
+      "mot": "purée",
+      "nature": "nom féminin",
+      "definition": "Aliment cuit puis écrasé."
+    },
+    {
+      "id": "2026-2027-ce1-044",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 44,
+      "mot": "datte",
+      "nature": "nom féminin",
+      "definition": "Fruit sucré du palmier-dattier."
+    },
+    {
+      "id": "2026-2027-ce1-045",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 45,
+      "mot": "verre",
+      "nature": "nom masculin",
+      "definition": "Récipient pour boire, souvent transparent."
+    },
+    {
+      "id": "2026-2027-ce1-046",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 46,
+      "mot": "tasse",
+      "nature": "nom féminin",
+      "definition": "Petit récipient avec une anse pour boire."
+    },
+    {
+      "id": "2026-2027-ce1-047",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 47,
+      "mot": "nappe",
+      "nature": "nom féminin",
+      "definition": "Tissu posé sur une table pour le repas."
+    },
+    {
+      "id": "2026-2027-ce1-048",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 48,
+      "mot": "juteux",
+      "nature": "adjectif",
+      "definition": "Qui contient beaucoup de jus."
+    },
+    {
+      "id": "2026-2027-ce1-049",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 49,
+      "mot": "sorbet",
+      "nature": "nom masculin",
+      "definition": "Dessert glacé préparé avec de l'eau et des fruits."
+    },
+    {
+      "id": "2026-2027-ce1-050",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 2,
+      "numero": 50,
+      "mot": "sardine",
+      "nature": "nom féminin",
+      "definition": "Petit poisson de mer souvent conservé à l'huile."
+    },
+    {
+      "id": "2026-2027-ce1-051",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 51,
+      "mot": "semoule",
+      "nature": "nom féminin",
+      "definition": "Grains de céréales grossièrement moulus."
+    },
+    {
+      "id": "2026-2027-ce1-052",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 52,
+      "mot": "compote",
+      "nature": "nom féminin",
+      "definition": "Dessert de fruits cuits, qui peuvent être en morceaux ou écrasés."
+    },
+    {
+      "id": "2026-2027-ce1-053",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 53,
+      "mot": "tartine",
+      "nature": "nom féminin",
+      "definition": "Tranche de pain garnie."
+    },
+    {
+      "id": "2026-2027-ce1-054",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 54,
+      "mot": "ciboule",
+      "nature": "nom féminin",
+      "definition": "Plante aromatique proche de l’oignon."
+    },
+    {
+      "id": "2026-2027-ce1-055",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 55,
+      "mot": "louche",
+      "nature": "nom féminin",
+      "definition": "Ustensile à long manche pour servir la soupe."
+    },
+    {
+      "id": "2026-2027-ce1-056",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 56,
+      "mot": "pétrir",
+      "nature": "verbe",
+      "definition": "Travailler une pâte avec les mains."
+    },
+    {
+      "id": "2026-2027-ce1-057",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 57,
+      "mot": "étaler",
+      "nature": "verbe",
+      "definition": "Étendre une préparation sur une surface, par exemple aplatir une pâte au rouleau."
+    },
+    {
+      "id": "2026-2027-ce1-058",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 58,
+      "mot": "croûte",
+      "nature": "nom féminin",
+      "definition": "Partie extérieure durcie d'un aliment."
+    },
+    {
+      "id": "2026-2027-ce1-059",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 59,
+      "mot": "épicé",
+      "nature": "adjectif",
+      "definition": "Relevé par des épices."
+    },
+    {
+      "id": "2026-2027-ce1-060",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 60,
+      "mot": "basilic",
+      "nature": "nom masculin",
+      "definition": "Plante aromatique à feuilles odorantes."
+    },
+    {
+      "id": "2026-2027-ce1-061",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 61,
+      "mot": "vinaigre",
+      "nature": "nom masculin",
+      "definition": "Liquide acide utilisé pour assaisonner."
+    },
+    {
+      "id": "2026-2027-ce1-062",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 62,
+      "mot": "moutarde",
+      "nature": "nom féminin",
+      "definition": "Condiment piquant à base de graines."
+    },
+    {
+      "id": "2026-2027-ce1-063",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 63,
+      "mot": "savourer",
+      "nature": "verbe",
+      "definition": "Apprécier pleinement le goût d'un aliment."
+    },
+    {
+      "id": "2026-2027-ce1-064",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 64,
+      "mot": "hacher",
+      "nature": "verbe",
+      "definition": "Couper un aliment en très petits morceaux."
+    },
+    {
+      "id": "2026-2027-ce1-065",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 65,
+      "mot": "poireau",
+      "nature": "nom masculin",
+      "definition": "Légume à long fût blanc et feuilles vertes."
+    },
+    {
+      "id": "2026-2027-ce1-066",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 66,
+      "mot": "croquer",
+      "nature": "verbe",
+      "definition": "Mordre un aliment en le faisant craquer."
+    },
+    {
+      "id": "2026-2027-ce1-067",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 67,
+      "mot": "mâcher",
+      "nature": "verbe",
+      "definition": "Écraser un aliment avec les dents."
+    },
+    {
+      "id": "2026-2027-ce1-068",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 68,
+      "mot": "quiche",
+      "nature": "nom féminin",
+      "definition": "Tarte salée garnie d'un appareil aux œufs."
+    },
+    {
+      "id": "2026-2027-ce1-069",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 69,
+      "mot": "gingembre",
+      "nature": "nom masculin",
+      "definition": "Rhizome épicé à saveur chaude."
+    },
+    {
+      "id": "2026-2027-ce1-070",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 70,
+      "mot": "grenadine",
+      "nature": "nom féminin",
+      "definition": "Boisson sucrée aromatisée à la grenade."
+    },
+    {
+      "id": "2026-2027-ce1-071",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 71,
+      "mot": "brûlant",
+      "nature": "adjectif",
+      "definition": "Très chaud, au point de brûler."
+    },
+    {
+      "id": "2026-2027-ce1-072",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 72,
+      "mot": "délicat",
+      "nature": "adjectif",
+      "definition": "Fin et peu prononcé, en parlant d'une saveur."
+    },
+    {
+      "id": "2026-2027-ce1-073",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 73,
+      "mot": "risotto",
+      "nature": "nom masculin",
+      "definition": "Plat italien de riz cuit dans un bouillon."
+    },
+    {
+      "id": "2026-2027-ce1-074",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 74,
+      "mot": "menthe",
+      "nature": "nom féminin",
+      "definition": "Plante aromatique au parfum frais."
+    },
+    {
+      "id": "2026-2027-ce1-075",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 3,
+      "numero": 75,
+      "mot": "céréale",
+      "nature": "nom féminin",
+      "definition": "Plante comme le blé, le riz ou le maïs, cultivée pour ses grains."
+    },
+    {
+      "id": "2026-2027-ce1-076",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 76,
+      "mot": "framboise",
+      "nature": "nom féminin",
+      "definition": "Petit fruit rouge proche de la mûre."
+    },
+    {
+      "id": "2026-2027-ce1-077",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 77,
+      "mot": "saucisse",
+      "nature": "nom féminin",
+      "definition": "Préparation de viande hachée dans un boyau."
+    },
+    {
+      "id": "2026-2027-ce1-078",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 78,
+      "mot": "nouille",
+      "nature": "nom féminin",
+      "definition": "Pâte alimentaire longue ou courte."
+    },
+    {
+      "id": "2026-2027-ce1-079",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 79,
+      "mot": "savoureux",
+      "nature": "adjectif",
+      "definition": "Qui a un goût agréable."
+    },
+    {
+      "id": "2026-2027-ce1-080",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 80,
+      "mot": "hamburger",
+      "nature": "nom masculin",
+      "definition": "Pain rond garni d'une préparation salée."
+    },
+    {
+      "id": "2026-2027-ce1-081",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 81,
+      "mot": "chapelure",
+      "nature": "nom féminin",
+      "definition": "Pain sec réduit en miettes pour paner."
+    },
+    {
+      "id": "2026-2027-ce1-082",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 82,
+      "mot": "sandwich",
+      "nature": "nom masculin",
+      "definition": "Pain garni de différents aliments."
+    },
+    {
+      "id": "2026-2027-ce1-083",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 83,
+      "mot": "kiwi",
+      "nature": "nom masculin",
+      "definition": "Petit fruit à chair verte et peau brune."
+    },
+    {
+      "id": "2026-2027-ce1-084",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 84,
+      "mot": "casserole",
+      "nature": "nom féminin",
+      "definition": "Récipient profond muni d'un manche."
+    },
+    {
+      "id": "2026-2027-ce1-085",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 85,
+      "mot": "serviette",
+      "nature": "nom féminin",
+      "definition": "Pièce de tissu ou de papier pour s'essuyer."
+    },
+    {
+      "id": "2026-2027-ce1-086",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 86,
+      "mot": "chauffer",
+      "nature": "verbe",
+      "definition": "Augmenter la température d'un aliment."
+    },
+    {
+      "id": "2026-2027-ce1-087",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 87,
+      "mot": "lentille",
+      "nature": "nom féminin",
+      "definition": "Graine comestible d'une plante légumineuse."
+    },
+    {
+      "id": "2026-2027-ce1-088",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 88,
+      "mot": "bouillon",
+      "nature": "nom masculin",
+      "definition": "Liquide de cuisson parfumé par des ingrédients."
+    },
+    {
+      "id": "2026-2027-ce1-089",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 89,
+      "mot": "pizza",
+      "nature": "nom féminin",
+      "definition": "Préparation de pâte garnie et cuite au four."
+    },
+    {
+      "id": "2026-2027-ce1-090",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 90,
+      "mot": "assiette",
+      "nature": "nom féminin",
+      "definition": "Récipient plat dans lequel on mange."
+    },
+    {
+      "id": "2026-2027-ce1-091",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 91,
+      "mot": "cannelle",
+      "nature": "nom féminin",
+      "definition": "Écorce parfumée utilisée comme épice."
+    },
+    {
+      "id": "2026-2027-ce1-092",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 92,
+      "mot": "bouteille",
+      "nature": "nom féminin",
+      "definition": "Récipient à goulot étroit pour un liquide."
+    },
+    {
+      "id": "2026-2027-ce1-093",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 93,
+      "mot": "briquette",
+      "nature": "nom féminin",
+      "definition": "Petit emballage en forme de brique."
+    },
+    {
+      "id": "2026-2027-ce1-094",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 94,
+      "mot": "steak",
+      "nature": "nom masculin",
+      "definition": "Tranche épaisse de viande destinée à être cuite."
+    },
+    {
+      "id": "2026-2027-ce1-095",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 95,
+      "mot": "poêle",
+      "nature": "nom féminin",
+      "definition": "Ustensile plat utilisé pour cuire sur le feu."
+    },
+    {
+      "id": "2026-2027-ce1-096",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 96,
+      "mot": "cuillère",
+      "nature": "nom féminin",
+      "definition": "Ustensile à manche et partie creuse."
+    },
+    {
+      "id": "2026-2027-ce1-097",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 97,
+      "mot": "groseille",
+      "nature": "nom féminin",
+      "definition": "Petite baie acidulée en grappes."
+    },
+    {
+      "id": "2026-2027-ce1-098",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 98,
+      "mot": "fourchette",
+      "nature": "nom féminin",
+      "definition": "Ustensile à dents pour saisir les aliments."
+    },
+    {
+      "id": "2026-2027-ce1-099",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 99,
+      "mot": "bouillir",
+      "nature": "verbe",
+      "definition": "Cuire dans un liquide qui forme des bulles."
+    },
+    {
+      "id": "2026-2027-ce1-100",
+      "edition": "2026-2027",
+      "niveau": "CE1",
+      "palier": 4,
+      "numero": 100,
+      "mot": "moelleux",
+      "nature": "adjectif",
+      "definition": "Souple, tendre et agréable en bouche."
+    }
+  ]
+}

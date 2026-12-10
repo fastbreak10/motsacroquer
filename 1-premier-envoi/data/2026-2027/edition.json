@@ -1,0 +1,118 @@
+{
+  "edition": "2026-2027",
+  "title": "Mots à croquer — Épellation — The École",
+  "theme": "Cuisine et alimentation",
+  "sourcePdf": "referentiel-officiel.pdf",
+  "pdfHeadersDetected": [
+    "FRENCH SPELLING BEE 2027"
+  ],
+  "headerDiscrepancyNote": "Le logo officiel affiche « The École 2026 » tandis que le PDF officiel affiche « FRENCH SPELLING BEE 2027 ». L'identifiant d'édition retenu est 2026-2027.",
+  "totalWords": 800,
+  "levels": [
+    {
+      "slug": "cp",
+      "label": "CP",
+      "file": "cp.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "ce1",
+      "label": "CE1",
+      "file": "ce1.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "ce2",
+      "label": "CE2",
+      "file": "ce2.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "cm1",
+      "label": "CM1",
+      "file": "cm1.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "cm2",
+      "label": "CM2",
+      "file": "cm2.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "6e",
+      "label": "6e",
+      "file": "6e.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "5e",
+      "label": "5e",
+      "file": "5e.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    },
+    {
+      "slug": "4e",
+      "label": "4e",
+      "file": "4e.json",
+      "count": 100,
+      "paliers": {
+        "1": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25
+      }
+    }
+  ],
+  "natureDistribution": {
+    "nom masculin": 241,
+    "adjectif": 87,
+    "nom féminin": 289,
+    "verbe": 165,
+    "adverbe": 18
+  },
+  "duplicateWordsAcrossLevels": [],
+  "verifiedAt": "2026-12-10T16:36:57.297Z"
+}

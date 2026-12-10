@@ -1,0 +1,1008 @@
+{
+  "edition": "2026-2027",
+  "niveau": "CP",
+  "slug": "cp",
+  "sourcePdf": "referentiel-officiel.pdf",
+  "mots": [
+    {
+      "id": "2026-2027-cp-001",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 1,
+      "mot": "riz",
+      "nature": "nom masculin",
+      "definition": "Céréale dont on mange les grains après cuisson."
+    },
+    {
+      "id": "2026-2027-cp-002",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 2,
+      "mot": "bol",
+      "nature": "nom masculin",
+      "definition": "Récipient rond et creux dans lequel on peut boire ou manger."
+    },
+    {
+      "id": "2026-2027-cp-003",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 3,
+      "mot": "pur",
+      "nature": "adjectif",
+      "definition": "Sans mélange ni ajout."
+    },
+    {
+      "id": "2026-2027-cp-004",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 4,
+      "mot": "soupe",
+      "nature": "nom féminin",
+      "definition": "Préparation liquide consommée chaude ou froide."
+    },
+    {
+      "id": "2026-2027-cp-005",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 5,
+      "mot": "sel",
+      "nature": "nom masculin",
+      "definition": "Substance minérale que l’on ajoute aux aliments pour leur donner un goût salé."
+    },
+    {
+      "id": "2026-2027-cp-006",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 6,
+      "mot": "mie",
+      "nature": "nom féminin",
+      "definition": "Partie tendre à l'intérieur du pain."
+    },
+    {
+      "id": "2026-2027-cp-007",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 7,
+      "mot": "bar",
+      "nature": "nom masculin",
+      "definition": "Poisson de mer à chair blanche."
+    },
+    {
+      "id": "2026-2027-cp-008",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 8,
+      "mot": "bon",
+      "nature": "adjectif",
+      "definition": "Agréable au goût."
+    },
+    {
+      "id": "2026-2027-cp-009",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 9,
+      "mot": "cru",
+      "nature": "adjectif",
+      "definition": "Qui n'a pas été cuit."
+    },
+    {
+      "id": "2026-2027-cp-010",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 10,
+      "mot": "dur",
+      "nature": "adjectif",
+      "definition": "Qui résiste à la pression."
+    },
+    {
+      "id": "2026-2027-cp-011",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 11,
+      "mot": "mou",
+      "nature": "adjectif",
+      "definition": "Qui se déforme facilement."
+    },
+    {
+      "id": "2026-2027-cp-012",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 12,
+      "mot": "repas",
+      "nature": "nom masculin",
+      "definition": "Ensemble des aliments consommés à un moment."
+    },
+    {
+      "id": "2026-2027-cp-013",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 13,
+      "mot": "manger",
+      "nature": "verbe",
+      "definition": "Prendre de la nourriture."
+    },
+    {
+      "id": "2026-2027-cp-014",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 14,
+      "mot": "pomme",
+      "nature": "nom féminin",
+      "definition": "Fruit rond du pommier."
+    },
+    {
+      "id": "2026-2027-cp-015",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 15,
+      "mot": "pot",
+      "nature": "nom masculin",
+      "definition": "Récipient servant à conserver un aliment."
+    },
+    {
+      "id": "2026-2027-cp-016",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 16,
+      "mot": "jus",
+      "nature": "nom masculin",
+      "definition": "Liquide extrait d'un fruit ou d'un aliment."
+    },
+    {
+      "id": "2026-2027-cp-017",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 17,
+      "mot": "pain",
+      "nature": "nom masculin",
+      "definition": "Aliment fabriqué avec de la farine et cuit."
+    },
+    {
+      "id": "2026-2027-cp-018",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 18,
+      "mot": "miel",
+      "nature": "nom masculin",
+      "definition": "Substance sucrée fabriquée par les abeilles."
+    },
+    {
+      "id": "2026-2027-cp-019",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 19,
+      "mot": "four",
+      "nature": "nom masculin",
+      "definition": "Appareil fermé servant à cuire les aliments."
+    },
+    {
+      "id": "2026-2027-cp-020",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 20,
+      "mot": "amer",
+      "nature": "adjectif",
+      "definition": "Qui possède une saveur amère."
+    },
+    {
+      "id": "2026-2027-cp-021",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 21,
+      "mot": "menu",
+      "nature": "nom masculin",
+      "definition": "Liste des plats proposés pour un repas."
+    },
+    {
+      "id": "2026-2027-cp-022",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 22,
+      "mot": "plat",
+      "nature": "nom masculin",
+      "definition": "Récipient dans lequel on sert un mets."
+    },
+    {
+      "id": "2026-2027-cp-023",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 23,
+      "mot": "lait",
+      "nature": "nom masculin",
+      "definition": "Liquide blanc produit par les femelles des mammifères pour nourrir leurs petits."
+    },
+    {
+      "id": "2026-2027-cp-024",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 24,
+      "mot": "rond",
+      "nature": "adjectif",
+      "definition": "Qui a la forme d'un cercle ou d'une boule."
+    },
+    {
+      "id": "2026-2027-cp-025",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 1,
+      "numero": 25,
+      "mot": "doux",
+      "nature": "adjectif",
+      "definition": "Qui a une saveur peu forte ou une texture souple."
+    },
+    {
+      "id": "2026-2027-cp-026",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 26,
+      "mot": "poire",
+      "nature": "nom féminin",
+      "definition": "Fruit du poirier."
+    },
+    {
+      "id": "2026-2027-cp-027",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 27,
+      "mot": "sucre",
+      "nature": "nom masculin",
+      "definition": "Substance au goût doux utilisée pour sucrer."
+    },
+    {
+      "id": "2026-2027-cp-028",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 28,
+      "mot": "tarte",
+      "nature": "nom féminin",
+      "definition": "Préparation cuite avec une pâte et une garniture."
+    },
+    {
+      "id": "2026-2027-cp-029",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 29,
+      "mot": "olive",
+      "nature": "nom féminin",
+      "definition": "Petit fruit dont on extrait de l'huile."
+    },
+    {
+      "id": "2026-2027-cp-030",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 30,
+      "mot": "melon",
+      "nature": "nom masculin",
+      "definition": "Gros fruit sucré à chair orangée."
+    },
+    {
+      "id": "2026-2027-cp-031",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 31,
+      "mot": "poule",
+      "nature": "nom féminin",
+      "definition": "Oiseau élevé pour ses œufs ou sa viande."
+    },
+    {
+      "id": "2026-2027-cp-032",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 32,
+      "mot": "cacao",
+      "nature": "nom masculin",
+      "definition": "Poudre issue des fèves de cacao."
+    },
+    {
+      "id": "2026-2027-cp-033",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 33,
+      "mot": "laver",
+      "nature": "verbe",
+      "definition": "Nettoyer avec de l'eau."
+    },
+    {
+      "id": "2026-2027-cp-034",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 34,
+      "mot": "glace",
+      "nature": "nom féminin",
+      "definition": "Dessert sucré que l’on mange congelé."
+    },
+    {
+      "id": "2026-2027-cp-035",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 35,
+      "mot": "cuire",
+      "nature": "verbe",
+      "definition": "Préparer un aliment sous l'effet de la chaleur."
+    },
+    {
+      "id": "2026-2027-cp-036",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 36,
+      "mot": "boire",
+      "nature": "verbe",
+      "definition": "Avaler un liquide."
+    },
+    {
+      "id": "2026-2027-cp-037",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 37,
+      "mot": "chou",
+      "nature": "nom masculin",
+      "definition": "Plante potagère dont on mange les feuilles."
+    },
+    {
+      "id": "2026-2027-cp-038",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 38,
+      "mot": "pâte",
+      "nature": "nom féminin",
+      "definition": "En cuisine, mélange souple, souvent à base de farine, qui sert à faire du pain, des tartes ou d’autres aliments."
+    },
+    {
+      "id": "2026-2027-cp-039",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 39,
+      "mot": "café",
+      "nature": "nom masculin",
+      "definition": "Boisson préparée avec des grains torréfiés."
+    },
+    {
+      "id": "2026-2027-cp-040",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 40,
+      "mot": "salé",
+      "nature": "adjectif",
+      "definition": "Qui contient du sel."
+    },
+    {
+      "id": "2026-2027-cp-041",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 41,
+      "mot": "froid",
+      "nature": "adjectif",
+      "definition": "Dont la température est basse."
+    },
+    {
+      "id": "2026-2027-cp-042",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 42,
+      "mot": "frais",
+      "nature": "adjectif",
+      "definition": "Qui vient d'être préparé ou récolté."
+    },
+    {
+      "id": "2026-2027-cp-043",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 43,
+      "mot": "navet",
+      "nature": "nom masculin",
+      "definition": "Légume-racine blanc souvent cuit."
+    },
+    {
+      "id": "2026-2027-cp-044",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 44,
+      "mot": "tamis",
+      "nature": "nom masculin",
+      "definition": "Ustensile à mailles pour filtrer une poudre."
+    },
+    {
+      "id": "2026-2027-cp-045",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 45,
+      "mot": "farine",
+      "nature": "nom féminin",
+      "definition": "Poudre obtenue en moulant des céréales."
+    },
+    {
+      "id": "2026-2027-cp-046",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 46,
+      "mot": "salade",
+      "nature": "nom féminin",
+      "definition": "Plat de végétaux crus ou cuits assaisonnés."
+    },
+    {
+      "id": "2026-2027-cp-047",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 47,
+      "mot": "banane",
+      "nature": "nom féminin",
+      "definition": "Fruit jaune allongé à peau épaisse."
+    },
+    {
+      "id": "2026-2027-cp-048",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 48,
+      "mot": "tomate",
+      "nature": "nom féminin",
+      "definition": "Fruit rouge souvent utilisé comme légume."
+    },
+    {
+      "id": "2026-2027-cp-049",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 49,
+      "mot": "citron",
+      "nature": "nom masculin",
+      "definition": "Agrume jaune au jus acide."
+    },
+    {
+      "id": "2026-2027-cp-050",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 2,
+      "numero": 50,
+      "mot": "couper",
+      "nature": "verbe",
+      "definition": "Séparer avec un instrument tranchant."
+    },
+    {
+      "id": "2026-2027-cp-051",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 51,
+      "mot": "jambon",
+      "nature": "nom masculin",
+      "definition": "Viande de porc conservée et préparée."
+    },
+    {
+      "id": "2026-2027-cp-052",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 52,
+      "mot": "graine",
+      "nature": "nom féminin",
+      "definition": "Partie d’une plante qui peut germer et donner une nouvelle plante."
+    },
+    {
+      "id": "2026-2027-cp-053",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 53,
+      "mot": "bonbon",
+      "nature": "nom masculin",
+      "definition": "Petite confiserie sucrée."
+    },
+    {
+      "id": "2026-2027-cp-054",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 54,
+      "mot": "crème",
+      "nature": "nom féminin",
+      "definition": "Partie du lait riche en matière grasse."
+    },
+    {
+      "id": "2026-2027-cp-055",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 55,
+      "mot": "sucré",
+      "nature": "adjectif",
+      "definition": "Qui a le goût du sucre."
+    },
+    {
+      "id": "2026-2027-cp-056",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 56,
+      "mot": "râper",
+      "nature": "verbe",
+      "definition": "Réduire en petits copeaux avec une râpe."
+    },
+    {
+      "id": "2026-2027-cp-057",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 57,
+      "mot": "mélanger",
+      "nature": "verbe",
+      "definition": "Réunir plusieurs ingrédients en les remuant."
+    },
+    {
+      "id": "2026-2027-cp-058",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 58,
+      "mot": "préparer",
+      "nature": "verbe",
+      "definition": "Rendre un aliment prêt à être utilisé ou à être servi."
+    },
+    {
+      "id": "2026-2027-cp-059",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 59,
+      "mot": "fraise",
+      "nature": "nom féminin",
+      "definition": "Petit fruit rouge parfumé."
+    },
+    {
+      "id": "2026-2027-cp-060",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 60,
+      "mot": "raisin",
+      "nature": "nom masculin",
+      "definition": "Fruit de la vigne réuni en grappes."
+    },
+    {
+      "id": "2026-2027-cp-061",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 61,
+      "mot": "cerise",
+      "nature": "nom féminin",
+      "definition": "Petit fruit à noyau souvent rouge."
+    },
+    {
+      "id": "2026-2027-cp-062",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 62,
+      "mot": "poulet",
+      "nature": "nom masculin",
+      "definition": "Jeune animal de l’espèce de la poule, ou viande de cet animal."
+    },
+    {
+      "id": "2026-2027-cp-063",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 63,
+      "mot": "ananas",
+      "nature": "nom masculin",
+      "definition": "Fruit tropical à peau épaisse et chair sucrée."
+    },
+    {
+      "id": "2026-2027-cp-064",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 64,
+      "mot": "fromage",
+      "nature": "nom masculin",
+      "definition": "Aliment obtenu à partir de lait transformé."
+    },
+    {
+      "id": "2026-2027-cp-065",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 65,
+      "mot": "chaud",
+      "nature": "adjectif",
+      "definition": "Dont la température est élevée."
+    },
+    {
+      "id": "2026-2027-cp-066",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 66,
+      "mot": "chocolat",
+      "nature": "nom masculin",
+      "definition": "Produit sucré fabriqué avec du cacao."
+    },
+    {
+      "id": "2026-2027-cp-067",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 67,
+      "mot": "goûter",
+      "nature": "verbe",
+      "definition": "Mettre un aliment en bouche pour en connaître la saveur."
+    },
+    {
+      "id": "2026-2027-cp-068",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 68,
+      "mot": "pêche",
+      "nature": "nom féminin",
+      "definition": "Fruit à noyau à peau veloutée."
+    },
+    {
+      "id": "2026-2027-cp-069",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 69,
+      "mot": "thé",
+      "nature": "nom masculin",
+      "definition": "Boisson obtenue en infusant des feuilles."
+    },
+    {
+      "id": "2026-2027-cp-070",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 70,
+      "mot": "cuisine",
+      "nature": "nom féminin",
+      "definition": "Pièce où l'on prépare les repas ; art de préparer les aliments."
+    },
+    {
+      "id": "2026-2027-cp-071",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 71,
+      "mot": "beurre",
+      "nature": "nom masculin",
+      "definition": "Matière grasse fabriquée à partir de crème."
+    },
+    {
+      "id": "2026-2027-cp-072",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 72,
+      "mot": "biscuit",
+      "nature": "nom masculin",
+      "definition": "Petit gâteau sec ou moelleux."
+    },
+    {
+      "id": "2026-2027-cp-073",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 73,
+      "mot": "abricot",
+      "nature": "nom masculin",
+      "definition": "Fruit orangé à noyau."
+    },
+    {
+      "id": "2026-2027-cp-074",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 74,
+      "mot": "fondant",
+      "nature": "adjectif",
+      "definition": "Qui fond facilement en bouche."
+    },
+    {
+      "id": "2026-2027-cp-075",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 3,
+      "numero": 75,
+      "mot": "brioche",
+      "nature": "nom féminin",
+      "definition": "Pain moelleux enrichi en beurre et en œufs."
+    },
+    {
+      "id": "2026-2027-cp-076",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 76,
+      "mot": "couteau",
+      "nature": "nom masculin",
+      "definition": "Ustensile à lame pour couper."
+    },
+    {
+      "id": "2026-2027-cp-077",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 77,
+      "mot": "gâteau",
+      "nature": "nom masculin",
+      "definition": "Préparation sucrée cuite au four."
+    },
+    {
+      "id": "2026-2027-cp-078",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 78,
+      "mot": "eau",
+      "nature": "nom féminin",
+      "definition": "Liquide transparent qui forme les rivières, les lacs et les mers."
+    },
+    {
+      "id": "2026-2027-cp-079",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 79,
+      "mot": "carotte",
+      "nature": "nom féminin",
+      "definition": "Racine orange consommée comme légume."
+    },
+    {
+      "id": "2026-2027-cp-080",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 80,
+      "mot": "poisson",
+      "nature": "nom masculin",
+      "definition": "Animal aquatique consommé comme aliment."
+    },
+    {
+      "id": "2026-2027-cp-081",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 81,
+      "mot": "gourmand",
+      "nature": "adjectif",
+      "definition": "Qui aime beaucoup manger."
+    },
+    {
+      "id": "2026-2027-cp-082",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 82,
+      "mot": "confiture",
+      "nature": "nom féminin",
+      "definition": "Préparation de fruits cuits avec du sucre."
+    },
+    {
+      "id": "2026-2027-cp-083",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 83,
+      "mot": "haricot",
+      "nature": "nom masculin",
+      "definition": "Plante dont on mange les graines ou les gousses."
+    },
+    {
+      "id": "2026-2027-cp-084",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 84,
+      "mot": "épinard",
+      "nature": "nom masculin",
+      "definition": "Plante potagère à feuilles vertes."
+    },
+    {
+      "id": "2026-2027-cp-085",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 85,
+      "mot": "déjeuner",
+      "nature": "nom masculin",
+      "definition": "Repas pris au milieu de la journée."
+    },
+    {
+      "id": "2026-2027-cp-086",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 86,
+      "mot": "noix",
+      "nature": "nom féminin",
+      "definition": "Fruit à coque contenant un cerneau."
+    },
+    {
+      "id": "2026-2027-cp-087",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 87,
+      "mot": "dessert",
+      "nature": "nom masculin",
+      "definition": "Plat sucré servi à la fin du repas."
+    },
+    {
+      "id": "2026-2027-cp-088",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 88,
+      "mot": "baguette",
+      "nature": "nom féminin",
+      "definition": "Pain long et étroit."
+    },
+    {
+      "id": "2026-2027-cp-089",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 89,
+      "mot": "omelette",
+      "nature": "nom féminin",
+      "definition": "Préparation d'œufs battus puis cuits."
+    },
+    {
+      "id": "2026-2027-cp-090",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 90,
+      "mot": "griller",
+      "nature": "verbe",
+      "definition": "Cuire sur un gril ou à forte chaleur."
+    },
+    {
+      "id": "2026-2027-cp-091",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 91,
+      "mot": "vanille",
+      "nature": "nom féminin",
+      "definition": "Épice parfumée issue d'une orchidée."
+    },
+    {
+      "id": "2026-2027-cp-092",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 92,
+      "mot": "doucement",
+      "nature": "adverbe",
+      "definition": "D'une manière douce, sans brusquerie."
+    },
+    {
+      "id": "2026-2027-cp-093",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 93,
+      "mot": "croquant",
+      "nature": "adjectif",
+      "definition": "Qui craque sous la dent."
+    },
+    {
+      "id": "2026-2027-cp-094",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 94,
+      "mot": "noisette",
+      "nature": "nom féminin",
+      "definition": "Fruit à coque du noisetier."
+    },
+    {
+      "id": "2026-2027-cp-095",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 95,
+      "mot": "éplucher",
+      "nature": "verbe",
+      "definition": "Retirer la peau d'un fruit ou d'un légume."
+    },
+    {
+      "id": "2026-2027-cp-096",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 96,
+      "mot": "yaourt",
+      "nature": "nom masculin",
+      "definition": "Lait fermenté devenu épais."
+    },
+    {
+      "id": "2026-2027-cp-097",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 97,
+      "mot": "délicieux",
+      "nature": "adjectif",
+      "definition": "Très agréable au goût."
+    },
+    {
+      "id": "2026-2027-cp-098",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 98,
+      "mot": "croissant",
+      "nature": "nom masculin",
+      "definition": "Viennoiserie feuilletée en forme de croissant."
+    },
+    {
+      "id": "2026-2027-cp-099",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 99,
+      "mot": "oignon",
+      "nature": "nom masculin",
+      "definition": "Bulbe aromatique utilisé pour cuisiner."
+    },
+    {
+      "id": "2026-2027-cp-100",
+      "edition": "2026-2027",
+      "niveau": "CP",
+      "palier": 4,
+      "numero": 100,
+      "mot": "œuf",
+      "nature": "nom masculin",
+      "definition": "Cellule reproductrice de la poule consommée."
+    }
+  ]
+}

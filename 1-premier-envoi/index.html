@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#003B49" />
+  <meta name="description" content="Mots à croquer — Épellation — The École 2026-2027. Entraînement ludique et accessible aux 800 mots de la cuisine et de l'alimentation du CP à la 4e." />
+  <title>Mots à croquer — Épellation — The École 2026-2027</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./assets/badges/chef-etoile.png" />
+  <link rel="apple-touch-icon" href="./assets/badges/chef-etoile.png" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+  <link rel="stylesheet" href="./styles/activities.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <div id="app-shell" class="app-shell">
+    <header id="app-header" class="app-header" role="banner"></header>
+    <main id="main-content" class="app-main" role="main" tabindex="-1"></main>
+    <footer id="app-footer" class="app-footer" role="contentinfo"></footer>
+  </div>
+
+  <!-- Live regions for screen readers (WCAG 2.2 AA) -->
+  <div id="sr-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="sr-alert" class="sr-only" role="alert" aria-live="assertive" aria-atomic="true"></div>
+
+  <!-- Modal host -->
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

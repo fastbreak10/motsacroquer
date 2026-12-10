@@ -1,0 +1,1008 @@
+{
+  "edition": "2026-2027",
+  "niveau": "6e",
+  "slug": "6e",
+  "sourcePdf": "referentiel-officiel.pdf",
+  "mots": [
+    {
+      "id": "2026-2027-6e-001",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 1,
+      "mot": "monder",
+      "nature": "verbe",
+      "definition": "Retirer la peau d'un aliment."
+    },
+    {
+      "id": "2026-2027-6e-002",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 2,
+      "mot": "singer",
+      "nature": "verbe",
+      "definition": "Saupoudrer de farine pour épaissir une sauce."
+    },
+    {
+      "id": "2026-2027-6e-003",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 3,
+      "mot": "sabler",
+      "nature": "verbe",
+      "definition": "Travailler farine et beurre jusqu'à obtenir du sable."
+    },
+    {
+      "id": "2026-2027-6e-004",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 4,
+      "mot": "gluten",
+      "nature": "nom masculin",
+      "definition": "Ensemble de protéines de certaines céréales."
+    },
+    {
+      "id": "2026-2027-6e-005",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 5,
+      "mot": "lipide",
+      "nature": "nom masculin",
+      "definition": "Matière grasse présente dans les aliments."
+    },
+    {
+      "id": "2026-2027-6e-006",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 6,
+      "mot": "brider",
+      "nature": "verbe",
+      "definition": "Attacher les membres d'une volaille."
+    },
+    {
+      "id": "2026-2027-6e-007",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 7,
+      "mot": "corser",
+      "nature": "verbe",
+      "definition": "Renforcer le goût ou la concentration."
+    },
+    {
+      "id": "2026-2027-6e-008",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 8,
+      "mot": "crozet",
+      "nature": "nom masculin",
+      "definition": "Petite pâte carrée au sarrasin."
+    },
+    {
+      "id": "2026-2027-6e-009",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 9,
+      "mot": "badiane",
+      "nature": "nom féminin",
+      "definition": "Fruit étoilé parfumé à l'anis."
+    },
+    {
+      "id": "2026-2027-6e-010",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 10,
+      "mot": "tourner",
+      "nature": "verbe",
+      "definition": "Façonner un légume en forme régulière."
+    },
+    {
+      "id": "2026-2027-6e-011",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 11,
+      "mot": "fleurer",
+      "nature": "verbe",
+      "definition": "Saupoudrer légèrement de farine."
+    },
+    {
+      "id": "2026-2027-6e-012",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 12,
+      "mot": "pectine",
+      "nature": "nom féminin",
+      "definition": "Substance végétale qui fait prendre les confitures."
+    },
+    {
+      "id": "2026-2027-6e-013",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 13,
+      "mot": "glucide",
+      "nature": "nom masculin",
+      "definition": "Sucre ou composé apparenté apportant de l'énergie."
+    },
+    {
+      "id": "2026-2027-6e-014",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 14,
+      "mot": "écumer",
+      "nature": "verbe",
+      "definition": "Retirer l'écume d'un liquide."
+    },
+    {
+      "id": "2026-2027-6e-015",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 15,
+      "mot": "évider",
+      "nature": "verbe",
+      "definition": "Retirer le cœur ou l'intérieur d'un aliment."
+    },
+    {
+      "id": "2026-2027-6e-016",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 16,
+      "mot": "inciser",
+      "nature": "verbe",
+      "definition": "Faire une entaille dans un aliment."
+    },
+    {
+      "id": "2026-2027-6e-017",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 17,
+      "mot": "ciseler",
+      "nature": "verbe",
+      "definition": "Couper très finement des herbes ou légumes."
+    },
+    {
+      "id": "2026-2027-6e-018",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 18,
+      "mot": "blette",
+      "nature": "nom féminin",
+      "definition": "Plante potagère dont on mange les feuilles et côtes."
+    },
+    {
+      "id": "2026-2027-6e-019",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 19,
+      "mot": "coller",
+      "nature": "verbe",
+      "definition": "Faire adhérer des éléments d'une préparation."
+    },
+    {
+      "id": "2026-2027-6e-020",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 20,
+      "mot": "pourpier",
+      "nature": "nom masculin",
+      "definition": "Plante dont les jeunes feuilles sont comestibles."
+    },
+    {
+      "id": "2026-2027-6e-021",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 21,
+      "mot": "pleurote",
+      "nature": "nom masculin",
+      "definition": "Champignon à lamelles dont le chapeau a souvent la forme d’un éventail et qui pousse généralement sur du bois."
+    },
+    {
+      "id": "2026-2027-6e-022",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 22,
+      "mot": "capucine",
+      "nature": "nom féminin",
+      "definition": "Fleur parfois utilisée en salade."
+    },
+    {
+      "id": "2026-2027-6e-023",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 23,
+      "mot": "verveine",
+      "nature": "nom féminin",
+      "definition": "Plante odorante utilisée en infusion."
+    },
+    {
+      "id": "2026-2027-6e-024",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 24,
+      "mot": "matelote",
+      "nature": "nom féminin",
+      "definition": "Plat de poisson mijoté dans une sauce."
+    },
+    {
+      "id": "2026-2027-6e-025",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 1,
+      "numero": 25,
+      "mot": "cotriade",
+      "nature": "nom féminin",
+      "definition": "Soupe bretonne de poissons."
+    },
+    {
+      "id": "2026-2027-6e-026",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 26,
+      "mot": "émonder",
+      "nature": "verbe",
+      "definition": "Retirer la peau de certains fruits."
+    },
+    {
+      "id": "2026-2027-6e-027",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 27,
+      "mot": "panisse",
+      "nature": "nom féminin",
+      "definition": "Galette de farine de pois chiche."
+    },
+    {
+      "id": "2026-2027-6e-028",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 28,
+      "mot": "griotte",
+      "nature": "nom féminin",
+      "definition": "Petite cerise souvent acidulée."
+    },
+    {
+      "id": "2026-2027-6e-029",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 29,
+      "mot": "romanesco",
+      "nature": "nom masculin",
+      "definition": "Variété de chou-fleur aux pointes vertes."
+    },
+    {
+      "id": "2026-2027-6e-030",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 30,
+      "mot": "cardamome",
+      "nature": "nom féminin",
+      "definition": "Épice issue des capsules d'une plante."
+    },
+    {
+      "id": "2026-2027-6e-031",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 31,
+      "mot": "escaloper",
+      "nature": "verbe",
+      "definition": "Couper une pièce en tranches minces."
+    },
+    {
+      "id": "2026-2027-6e-032",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 32,
+      "mot": "boulanger",
+      "nature": "nom masculin",
+      "definition": "Personne qui fabrique ou vend du pain."
+    },
+    {
+      "id": "2026-2027-6e-033",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 33,
+      "mot": "trancher",
+      "nature": "verbe",
+      "definition": "Couper en tranches."
+    },
+    {
+      "id": "2026-2027-6e-034",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 34,
+      "mot": "genièvre",
+      "nature": "nom masculin",
+      "definition": "Baie aromatique utilisée en cuisine."
+    },
+    {
+      "id": "2026-2027-6e-035",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 35,
+      "mot": "débrider",
+      "nature": "verbe",
+      "definition": "Libérer une volaille de ses liens."
+    },
+    {
+      "id": "2026-2027-6e-036",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 36,
+      "mot": "dégorger",
+      "nature": "verbe",
+      "definition": "Faire sortir le sang ou les impuretés par trempage."
+    },
+    {
+      "id": "2026-2027-6e-037",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 37,
+      "mot": "dégermer",
+      "nature": "verbe",
+      "definition": "Retirer le germe d'une gousse d'ail."
+    },
+    {
+      "id": "2026-2027-6e-038",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 38,
+      "mot": "déveiner",
+      "nature": "verbe",
+      "definition": "Retirer une veine d'un aliment."
+    },
+    {
+      "id": "2026-2027-6e-039",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 39,
+      "mot": "réaction",
+      "nature": "nom féminin",
+      "definition": "Transformation provoquée par l'interaction de substances."
+    },
+    {
+      "id": "2026-2027-6e-040",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 40,
+      "mot": "protéine",
+      "nature": "nom féminin",
+      "definition": "Substance nutritive formée d'acides aminés."
+    },
+    {
+      "id": "2026-2027-6e-041",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 41,
+      "mot": "fermenté",
+      "nature": "adjectif",
+      "definition": "Transformé par l'action de micro-organismes."
+    },
+    {
+      "id": "2026-2027-6e-042",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 42,
+      "mot": "livèche",
+      "nature": "nom féminin",
+      "definition": "Plante aromatique au goût de céleri."
+    },
+    {
+      "id": "2026-2027-6e-043",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 43,
+      "mot": "arroser",
+      "nature": "verbe",
+      "definition": "Verser régulièrement du jus sur un aliment en cuisson."
+    },
+    {
+      "id": "2026-2027-6e-044",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 44,
+      "mot": "diot",
+      "nature": "nom masculin",
+      "definition": "Saucisse savoyarde."
+    },
+    {
+      "id": "2026-2027-6e-045",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 45,
+      "mot": "enzyme",
+      "nature": "nom féminin",
+      "definition": "Substance favorisant une réaction biologique."
+    },
+    {
+      "id": "2026-2027-6e-046",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 46,
+      "mot": "dessaler",
+      "nature": "verbe",
+      "definition": "Enlever tout ou partie du sel contenu dans un aliment."
+    },
+    {
+      "id": "2026-2027-6e-047",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 47,
+      "mot": "truffade",
+      "nature": "nom féminin",
+      "definition": "Plat auvergnat de pommes de terre et de fromage."
+    },
+    {
+      "id": "2026-2027-6e-048",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 48,
+      "mot": "chemiser",
+      "nature": "verbe",
+      "definition": "Garnir l'intérieur d'un moule."
+    },
+    {
+      "id": "2026-2027-6e-049",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 49,
+      "mot": "mélisse",
+      "nature": "nom féminin",
+      "definition": "Plante parfumée employée en tisane."
+    },
+    {
+      "id": "2026-2027-6e-050",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 2,
+      "numero": 50,
+      "mot": "marjolaine",
+      "nature": "nom féminin",
+      "definition": "Plante aromatique proche de l'origan."
+    },
+    {
+      "id": "2026-2027-6e-051",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 51,
+      "mot": "extraction",
+      "nature": "nom féminin",
+      "definition": "Action de retirer une substance d'un mélange."
+    },
+    {
+      "id": "2026-2027-6e-052",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 52,
+      "mot": "frangipane",
+      "nature": "nom féminin",
+      "definition": "Crème pâtissière aux amandes."
+    },
+    {
+      "id": "2026-2027-6e-053",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 53,
+      "mot": "oxydation",
+      "nature": "nom féminin",
+      "definition": "Réaction avec l'oxygène."
+    },
+    {
+      "id": "2026-2027-6e-054",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 54,
+      "mot": "visqueux",
+      "nature": "adjectif",
+      "definition": "Épais et collant, comme un liquide qui s’écoule lentement."
+    },
+    {
+      "id": "2026-2027-6e-055",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 55,
+      "mot": "cédratier",
+      "nature": "nom masculin",
+      "definition": "Arbre produisant des cédrats."
+    },
+    {
+      "id": "2026-2027-6e-056",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 56,
+      "mot": "décoction",
+      "nature": "nom féminin",
+      "definition": "Extraction par ébullition de végétaux dans l'eau."
+    },
+    {
+      "id": "2026-2027-6e-057",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 57,
+      "mot": "échauder",
+      "nature": "verbe",
+      "definition": "Plonger rapidement dans l'eau bouillante."
+    },
+    {
+      "id": "2026-2027-6e-058",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 58,
+      "mot": "homogène",
+      "nature": "adjectif",
+      "definition": "Dont les éléments sont répartis uniformément."
+    },
+    {
+      "id": "2026-2027-6e-059",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 59,
+      "mot": "pounti",
+      "nature": "nom masculin",
+      "definition": "Spécialité auvergnate cuite au four, à base de verdure, de viande et souvent de pruneaux."
+    },
+    {
+      "id": "2026-2027-6e-060",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 60,
+      "mot": "trompette",
+      "nature": "nom féminin",
+      "definition": "Champignon comestible en forme de trompette."
+    },
+    {
+      "id": "2026-2027-6e-061",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 61,
+      "mot": "mirabelle",
+      "nature": "nom féminin",
+      "definition": "Petite prune jaune et sucrée."
+    },
+    {
+      "id": "2026-2027-6e-062",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 62,
+      "mot": "biseauter",
+      "nature": "verbe",
+      "definition": "Couper en biais."
+    },
+    {
+      "id": "2026-2027-6e-063",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 63,
+      "mot": "acidifiant",
+      "nature": "nom masculin",
+      "definition": "Additif qui augmente l’acidité d’un aliment."
+    },
+    {
+      "id": "2026-2027-6e-064",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 64,
+      "mot": "coagulation",
+      "nature": "nom féminin",
+      "definition": "Passage d’un liquide à une masse plus solide, comme pour le lait qui caille."
+    },
+    {
+      "id": "2026-2027-6e-065",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 65,
+      "mot": "gélifiant",
+      "nature": "nom masculin",
+      "definition": "Qui permet de transformer un liquide en gel."
+    },
+    {
+      "id": "2026-2027-6e-066",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 66,
+      "mot": "scorsonère",
+      "nature": "nom féminin",
+      "definition": "Légume-racine long et sombre."
+    },
+    {
+      "id": "2026-2027-6e-067",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 67,
+      "mot": "chiqueter",
+      "nature": "verbe",
+      "definition": "Faire des entailles sur le bord d'une pâte."
+    },
+    {
+      "id": "2026-2027-6e-068",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 68,
+      "mot": "angélique",
+      "nature": "nom féminin",
+      "definition": "Plante aromatique dont on confit les tiges."
+    },
+    {
+      "id": "2026-2027-6e-069",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 69,
+      "mot": "carbonnade",
+      "nature": "nom féminin",
+      "definition": "Plat mijoté de viande à la bière."
+    },
+    {
+      "id": "2026-2027-6e-070",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 70,
+      "mot": "mousseline",
+      "nature": "nom féminin",
+      "definition": "Préparation légère et lisse."
+    },
+    {
+      "id": "2026-2027-6e-071",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 71,
+      "mot": "bourrache",
+      "nature": "nom féminin",
+      "definition": "Plante dont les fleurs bleues sont comestibles."
+    },
+    {
+      "id": "2026-2027-6e-072",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 72,
+      "mot": "crosne",
+      "nature": "nom masculin",
+      "definition": "Petit tubercule à goût de noisette."
+    },
+    {
+      "id": "2026-2027-6e-073",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 73,
+      "mot": "tahini",
+      "nature": "nom masculin",
+      "definition": "Pâte de graines de sésame."
+    },
+    {
+      "id": "2026-2027-6e-074",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 74,
+      "mot": "tielle",
+      "nature": "nom féminin",
+      "definition": "Petite tourte méditerranéenne au poulpe."
+    },
+    {
+      "id": "2026-2027-6e-075",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 3,
+      "numero": 75,
+      "mot": "désarêter",
+      "nature": "verbe",
+      "definition": "Retirer les arêtes d'un poisson."
+    },
+    {
+      "id": "2026-2027-6e-076",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 76,
+      "mot": "sarriette",
+      "nature": "nom féminin",
+      "definition": "Herbe aromatique au goût poivré."
+    },
+    {
+      "id": "2026-2027-6e-077",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 77,
+      "mot": "soubressade",
+      "nature": "nom féminin",
+      "definition": "Saucisson épicé originaire des Baléares."
+    },
+    {
+      "id": "2026-2027-6e-078",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 78,
+      "mot": "craquelin",
+      "nature": "nom masculin",
+      "definition": "Biscuit sec ou petit pain croquant."
+    },
+    {
+      "id": "2026-2027-6e-079",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 79,
+      "mot": "succédané",
+      "nature": "nom masculin",
+      "definition": "Produit pouvant remplacer un autre."
+    },
+    {
+      "id": "2026-2027-6e-080",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 80,
+      "mot": "pulvérulent",
+      "nature": "adjectif",
+      "definition": "Qui se présente sous forme de poudre fine."
+    },
+    {
+      "id": "2026-2027-6e-081",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 81,
+      "mot": "gélification",
+      "nature": "nom féminin",
+      "definition": "Transformation d'un liquide en gel."
+    },
+    {
+      "id": "2026-2027-6e-082",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 82,
+      "mot": "caillette",
+      "nature": "nom féminin",
+      "definition": "Préparation charcutière de viande et d'herbes."
+    },
+    {
+      "id": "2026-2027-6e-083",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 83,
+      "mot": "chanterelle",
+      "nature": "nom féminin",
+      "definition": "Champignon à chapeau en coupe ou en entonnoir, dont le dessous présente des plis."
+    },
+    {
+      "id": "2026-2027-6e-084",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 84,
+      "mot": "désoperculer",
+      "nature": "verbe",
+      "definition": "Retirer l'opercule qui ferme une alvéole de miel."
+    },
+    {
+      "id": "2026-2027-6e-085",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 85,
+      "mot": "feuilletage",
+      "nature": "nom masculin",
+      "definition": "Ensemble de couches fines d'une pâte."
+    },
+    {
+      "id": "2026-2027-6e-086",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 86,
+      "mot": "quadriller",
+      "nature": "verbe",
+      "definition": "Tracer des lignes croisées sur une surface."
+    },
+    {
+      "id": "2026-2027-6e-087",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 87,
+      "mot": "effervescence",
+      "nature": "nom féminin",
+      "definition": "Formation de bulles dans un liquide."
+    },
+    {
+      "id": "2026-2027-6e-088",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 88,
+      "mot": "hétérogène",
+      "nature": "adjectif",
+      "definition": "Dont les éléments ne sont pas uniformément répartis."
+    },
+    {
+      "id": "2026-2027-6e-089",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 89,
+      "mot": "distillation",
+      "nature": "nom féminin",
+      "definition": "Séparation de substances par évaporation puis condensation."
+    },
+    {
+      "id": "2026-2027-6e-090",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 90,
+      "mot": "pissaladière",
+      "nature": "nom féminin",
+      "definition": "Tarte provençale aux oignons et aux anchois."
+    },
+    {
+      "id": "2026-2027-6e-091",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 91,
+      "mot": "émulsification",
+      "nature": "nom féminin",
+      "definition": "Dispersion d’un liquide en fines gouttes dans un autre liquide avec lequel il ne se mélange pas."
+    },
+    {
+      "id": "2026-2027-6e-092",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 92,
+      "mot": "déshumidifier",
+      "nature": "verbe",
+      "definition": "Retirer l'humidité d'un produit."
+    },
+    {
+      "id": "2026-2027-6e-093",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 93,
+      "mot": "minutieusement",
+      "nature": "adverbe",
+      "definition": "Avec beaucoup de soin et de précision."
+    },
+    {
+      "id": "2026-2027-6e-094",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 94,
+      "mot": "croustillance",
+      "nature": "nom féminin",
+      "definition": "Caractère d'un aliment croustillant."
+    },
+    {
+      "id": "2026-2027-6e-095",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 95,
+      "mot": "épaississant",
+      "nature": "nom masculin",
+      "definition": "Qui augmente l'épaisseur d'une préparation."
+    },
+    {
+      "id": "2026-2027-6e-096",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 96,
+      "mot": "réhydratation",
+      "nature": "nom féminin",
+      "definition": "Ajout d'eau à un produit desséché."
+    },
+    {
+      "id": "2026-2027-6e-097",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 97,
+      "mot": "saccharification",
+      "nature": "nom féminin",
+      "definition": "Transformation d'amidon en sucres."
+    },
+    {
+      "id": "2026-2027-6e-098",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 98,
+      "mot": "waterzoï",
+      "nature": "nom masculin",
+      "definition": "Plat belge de poisson ou de volaille, servi dans un bouillon lié à la crème ou aux jaunes d’œufs."
+    },
+    {
+      "id": "2026-2027-6e-099",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 99,
+      "mot": "shiitaké",
+      "nature": "nom masculin",
+      "definition": "Champignon asiatique à chapeau brun."
+    },
+    {
+      "id": "2026-2027-6e-100",
+      "edition": "2026-2027",
+      "niveau": "6e",
+      "palier": 4,
+      "numero": 100,
+      "mot": "kig-ha-farz",
+      "nature": "nom masculin",
+      "definition": "Plat breton à base de farine de sarrasin et de viande."
+    }
+  ]
+}

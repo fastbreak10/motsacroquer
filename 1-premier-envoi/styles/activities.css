@@ -1,0 +1,524 @@
+/* ==========================================================================
+   Styles spécifiques aux 10 activités, clavier français, feedback et bilans
+   ========================================================================== */
+
+.activity-container {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.activity-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+
+.activity-title-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.activity-title-group img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.activity-progress-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.activity-step-label {
+  font-weight: 800;
+  white-space: nowrap;
+  font-size: var(--text-sm);
+}
+
+/* Carte de question centrale */
+.exercise-card {
+  background: var(--color-white);
+  border: var(--border-width) solid var(--color-ink);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  margin-bottom: var(--space-5);
+}
+
+.audio-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+
+.hint-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+}
+
+.hint-box {
+  background: var(--surface-lavender-soft);
+  border: var(--border-thin) solid var(--color-ink);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-4);
+  text-align: center;
+}
+
+/* Clavier virtuel français (claviers US/QWERTY) */
+.french-keyboard {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: var(--border-thin) solid #A9C6D0;
+  background: var(--surface-subtle);
+}
+
+.french-keyboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.french-keyboard-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.fk-key {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: var(--border-thin) solid var(--color-ink);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-weight: 800;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.fk-key:hover {
+  background: var(--color-mint);
+  transform: translateY(-1px);
+}
+
+.fk-key--wide {
+  padding: 4px 14px;
+  font-size: var(--text-sm);
+}
+
+/* Feedback détaillé & diff orthographique */
+.feedback-panel {
+  border-radius: var(--radius-lg);
+  border: var(--border-width) solid var(--color-ink);
+  padding: var(--space-5);
+  margin-top: var(--space-5);
+}
+
+.feedback-panel--correct {
+  background: var(--surface-mint-soft);
+}
+
+.feedback-panel--aided {
+  background: var(--surface-gold-soft);
+}
+
+.feedback-panel--incorrect {
+  background: var(--surface-red-soft);
+  border-color: var(--color-red);
+}
+
+.feedback-headline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  margin: 0 0 var(--space-3);
+}
+
+.diff-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-3);
+  margin: var(--space-3) 0;
+}
+
+.diff-box {
+  background: var(--color-white);
+  border: var(--border-thin) solid var(--color-ink);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+
+.diff-box-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.diff-word {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  word-break: break-word;
+}
+
+.diff-char-ok {
+  color: var(--color-ink);
+}
+
+.diff-char-err {
+  background: var(--color-gold);
+  color: var(--color-red-dark);
+  border-radius: 4px;
+  padding: 0 2px;
+  text-decoration: underline;
+}
+
+.diff-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--space-3);
+}
+
+.diff-tag {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  border: 1.5px solid var(--color-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+/* Salade de lettres & À vos lettres ! */
+.letter-slots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: var(--space-5) 0;
+  min-height: 62px;
+}
+
+.letter-slot {
+  min-width: 48px;
+  height: 54px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  border: var(--border-width) dashed var(--color-ink);
+  background: var(--surface-subtle);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xl);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.letter-slot--filled {
+  border-style: solid;
+  background: var(--surface-mint-soft);
+}
+
+.letter-slot--fixed {
+  border-style: solid;
+  background: var(--color-white);
+  cursor: default;
+}
+
+.letter-slot--blank {
+  border-color: var(--color-sky-dark);
+  background: var(--surface-sky-soft);
+}
+
+.letter-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: var(--space-4) 0;
+}
+
+.letter-tile {
+  min-width: 52px;
+  min-height: 52px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  border: var(--border-width) solid var(--color-ink);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.letter-tile:hover:not(:disabled) {
+  background: var(--color-gold);
+  transform: translateY(-2px);
+}
+
+.letter-tile:disabled {
+  opacity: 0.28;
+  cursor: not-allowed;
+}
+
+.letter-tile--dragging {
+  opacity: 0.45;
+}
+
+/* Choix multiples (Gare aux pièges, Brigade, Mot mystère guidé, Ingrédient guidé) */
+.choices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-4) 0;
+}
+
+.choice-btn {
+  min-height: 62px;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: var(--border-width) solid var(--color-ink);
+  background: var(--color-white);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.choice-btn:hover:not(:disabled) {
+  background: var(--surface-sky-soft);
+  transform: translateY(-2px);
+}
+
+.choice-btn--correct {
+  background: var(--color-mint) !important;
+  border-color: var(--color-ink) !important;
+}
+
+.choice-btn--wrong {
+  background: var(--surface-red-soft) !important;
+  border-color: var(--color-red) !important;
+  color: var(--color-red-dark);
+}
+
+/* Menu des mots : catalogue & cartes mémoire */
+.menu-toolbar {
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+@media (max-width: 820px) {
+  .menu-toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .menu-toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+.word-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-4);
+}
+
+.word-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: var(--border-width) solid var(--color-ink);
+  background: var(--color-white);
+}
+
+.word-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.word-card-term {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  margin: 0;
+}
+
+.word-card-nature {
+  display: inline-block;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-lavender-soft);
+  border: 1px solid var(--color-ink);
+  margin-top: 4px;
+}
+
+.word-card-def {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.word-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.flashcard-stage {
+  text-align: center;
+  padding: var(--space-8) var(--space-6);
+  border-radius: var(--radius-lg);
+  border: var(--border-width) solid var(--color-ink);
+  background: var(--color-white);
+  margin-bottom: var(--space-5);
+}
+
+.flashcard-word-masked {
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  letter-spacing: 0.25em;
+  color: var(--color-sky-dark);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  display: inline-block;
+  margin: var(--space-4) 0;
+}
+
+.flashcard-word-revealed {
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  color: var(--color-ink);
+  margin: var(--space-3) 0;
+}
+
+/* Mode Jury (Grand Spelling Bee oral & Espace parent) */
+.jury-secret-panel {
+  border: var(--border-width) solid var(--color-ink);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  background: var(--surface-lavender-soft);
+  text-align: center;
+}
+
+.jury-spelling-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: var(--space-4) 0;
+}
+
+.jury-letter-chip {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: var(--border-thin) solid var(--color-ink);
+  background: var(--color-white);
+  font-weight: 800;
+}
+
+.jury-letter-chip small {
+  display: block;
+  font-weight: 600;
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
+/* Bilan de session */
+.summary-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-5) 0;
+}
+
+.stat-tile {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: var(--border-width) solid var(--color-ink);
+  background: var(--color-white);
+  text-align: center;
+}
+
+.stat-tile-value {
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: var(--color-ink);
+}
+
+.stat-tile-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  opacity: 0.82;
+}
+
+/* Tableau de bord */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.status-card-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border: var(--border-width) solid var(--color-ink);
+  background: var(--color-white);
+  cursor: pointer;
+  text-align: left;
+  transition: transform var(--transition-fast);
+}
+
+.status-card-btn:hover {
+  transform: translateY(-2px);
+}
+
+.status-card-btn--a_decouvrir { background: var(--status-discover-bg); }
+.status-card-btn--a_retravailler { background: var(--status-rework-bg); }
+.status-card-btn--en_cours { background: var(--status-progress-bg); }
+.status-card-btn--maitrise { background: var(--status-mastered-bg); }
