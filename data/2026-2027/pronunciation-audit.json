@@ -1,0 +1,1027 @@
+{
+  "edition": "2026-2027",
+  "generatedAt": "2026-12-10T16:36:57.291Z",
+  "note": "Métadonnées séparées du référentiel officiel. Cas signalés pour vérification humaine de la prononciation (Web Speech API) et de la désambiguïsation.",
+  "specialCharacters": {
+    "ligaturesOe": [
+      {
+        "id": "2026-2027-cp-100",
+        "mot": "œuf",
+        "niveau": "CP"
+      },
+      {
+        "id": "2026-2027-cm2-093",
+        "mot": "œnologie",
+        "niveau": "CM2"
+      }
+    ],
+    "apostrophes": [
+      {
+        "id": "2026-2027-4e-099",
+        "mot": "m'hanncha",
+        "niveau": "4e"
+      }
+    ],
+    "hyphens": [
+      {
+        "id": "2026-2027-cm2-081",
+        "mot": "aigre-doux",
+        "niveau": "CM2"
+      },
+      {
+        "id": "2026-2027-6e-100",
+        "mot": "kig-ha-farz",
+        "niveau": "6e"
+      },
+      {
+        "id": "2026-2027-5e-092",
+        "mot": "amuse-bouche",
+        "niveau": "5e"
+      },
+      {
+        "id": "2026-2027-5e-100",
+        "mot": "kouign-amann",
+        "niveau": "5e"
+      },
+      {
+        "id": "2026-2027-4e-051",
+        "mot": "sous-cuire",
+        "niveau": "4e"
+      }
+    ],
+    "diaereses": [
+      {
+        "id": "2026-2027-ce1-037",
+        "mot": "maïs",
+        "niveau": "CE1"
+      },
+      {
+        "id": "2026-2027-6e-098",
+        "mot": "waterzoï",
+        "niveau": "6e"
+      },
+      {
+        "id": "2026-2027-4e-003",
+        "mot": "aïoli",
+        "niveau": "4e"
+      },
+      {
+        "id": "2026-2027-4e-090",
+        "mot": "mélanoïdine",
+        "niveau": "4e"
+      }
+    ]
+  },
+  "loanwordsToVerifyAudio": [
+    {
+      "id": "2026-2027-cm1-007",
+      "mot": "accra",
+      "niveau": "CM1",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm1-017",
+      "mot": "rougail",
+      "niveau": "CM1",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm1-018",
+      "mot": "colombo",
+      "niveau": "CM1",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm1-019",
+      "mot": "poutine",
+      "niveau": "CM1",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm1-020",
+      "mot": "tapioca",
+      "niveau": "CM1",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm1-075",
+      "mot": "socca",
+      "niveau": "CM1",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-cm1-089",
+      "mot": "quinoa",
+      "niveau": "CM1",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm1-095",
+      "mot": "dacquoise",
+      "niveau": "CM1",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm1-096",
+      "mot": "kouglof",
+      "niveau": "CM1",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm1-100",
+      "mot": "pithiviers",
+      "niveau": "CM1",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm2-002",
+      "mot": "sumac",
+      "niveau": "CM2",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm2-008",
+      "mot": "manioc",
+      "niveau": "CM2",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm2-014",
+      "mot": "mesclun",
+      "niveau": "CM2",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm2-015",
+      "mot": "tamarin",
+      "niveau": "CM2",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm2-023",
+      "mot": "rutabaga",
+      "niveau": "CM2",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm2-025",
+      "mot": "cédrat",
+      "niveau": "CM2",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-cm2-030",
+      "mot": "salsifis",
+      "niveau": "CM2",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-cm2-044",
+      "mot": "salpêtre",
+      "niveau": "CM2",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-cm2-048",
+      "mot": "combava",
+      "niveau": "CM2",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-cm2-057",
+      "mot": "topinambour",
+      "niveau": "CM2",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-cm2-087",
+      "mot": "chiboust",
+      "niveau": "CM2",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm2-090",
+      "mot": "kumquat",
+      "niveau": "CM2",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm2-093",
+      "mot": "œnologie",
+      "niveau": "CM2",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-cm2-098",
+      "mot": "bouillabaisse",
+      "niveau": "CM2",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-6e-008",
+      "mot": "crozet",
+      "niveau": "6e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-6e-009",
+      "mot": "badiane",
+      "niveau": "6e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-6e-025",
+      "mot": "cotriade",
+      "niveau": "6e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-6e-027",
+      "mot": "panisse",
+      "niveau": "6e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-6e-029",
+      "mot": "romanesco",
+      "niveau": "6e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-6e-030",
+      "mot": "cardamome",
+      "niveau": "6e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-6e-034",
+      "mot": "genièvre",
+      "niveau": "6e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-6e-044",
+      "mot": "diot",
+      "niveau": "6e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-6e-047",
+      "mot": "truffade",
+      "niveau": "6e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-6e-059",
+      "mot": "pounti",
+      "niveau": "6e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-6e-066",
+      "mot": "scorsonère",
+      "niveau": "6e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-6e-067",
+      "mot": "chiqueter",
+      "niveau": "6e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-6e-072",
+      "mot": "crosne",
+      "niveau": "6e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-6e-073",
+      "mot": "tahini",
+      "niveau": "6e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-6e-074",
+      "mot": "tielle",
+      "niveau": "6e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-6e-077",
+      "mot": "soubressade",
+      "niveau": "6e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-6e-090",
+      "mot": "pissaladière",
+      "niveau": "6e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-6e-098",
+      "mot": "waterzoï",
+      "niveau": "6e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-6e-099",
+      "mot": "shiitaké",
+      "niveau": "6e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-6e-100",
+      "mot": "kig-ha-farz",
+      "niveau": "6e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-001",
+      "mot": "oca",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-002",
+      "mot": "mouna",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-005",
+      "mot": "rancio",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-009",
+      "mot": "bugne",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-010",
+      "mot": "mique",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-011",
+      "mot": "galanga",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-012",
+      "mot": "bretzel",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-013",
+      "mot": "munster",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-017",
+      "mot": "raifort",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-019",
+      "mot": "fenugrec",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-022",
+      "mot": "salpicon",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-024",
+      "mot": "chayote",
+      "niveau": "5e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-5e-032",
+      "mot": "streusel",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-039",
+      "mot": "gribiche",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-040",
+      "mot": "mélilot",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-041",
+      "mot": "aspérule",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-043",
+      "mot": "fénétra",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-045",
+      "mot": "corossol",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-049",
+      "mot": "farcement",
+      "niveau": "5e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-5e-053",
+      "mot": "hysope",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-055",
+      "mot": "gibelotte",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-058",
+      "mot": "pastilla",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-063",
+      "mot": "pérille",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-065",
+      "mot": "fricandeau",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-069",
+      "mot": "chérimole",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-070",
+      "mot": "escabèche",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-074",
+      "mot": "sapotille",
+      "niveau": "5e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-5e-085",
+      "mot": "physalis",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-093",
+      "mot": "spaetzle",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-094",
+      "mot": "quetsche",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-096",
+      "mot": "christophine",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-097",
+      "mot": "baeckeoffe",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-098",
+      "mot": "flammekueche",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-099",
+      "mot": "potjevleesch",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-5e-100",
+      "mot": "kouign-amann",
+      "niveau": "5e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-003",
+      "mot": "aïoli",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-004",
+      "mot": "maceron",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-007",
+      "mot": "livarot",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-016",
+      "mot": "baklava",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-020",
+      "mot": "mirepoix",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-022",
+      "mot": "chervis",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-023",
+      "mot": "makrout",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-024",
+      "mot": "meurette",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-025",
+      "mot": "bourride",
+      "niveau": "4e",
+      "palier": 1
+    },
+    {
+      "id": "2026-2027-4e-027",
+      "mot": "pochouse",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-028",
+      "mot": "arroche",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-029",
+      "mot": "harissa",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-034",
+      "mot": "gorgonzola",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-035",
+      "mot": "mascarpone",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-037",
+      "mot": "chermoula",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-038",
+      "mot": "cubèbe",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-039",
+      "mot": "tétragone",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-045",
+      "mot": "salmis",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-048",
+      "mot": "maniguette",
+      "niveau": "4e",
+      "palier": 2
+    },
+    {
+      "id": "2026-2027-4e-057",
+      "mot": "zlabia",
+      "niveau": "4e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-4e-059",
+      "mot": "mozzarella",
+      "niveau": "4e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-4e-068",
+      "mot": "msemen",
+      "niveau": "4e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-4e-069",
+      "mot": "sfenj",
+      "niveau": "4e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-4e-075",
+      "mot": "myrobolan",
+      "niveau": "4e",
+      "palier": 3
+    },
+    {
+      "id": "2026-2027-4e-076",
+      "mot": "limoncello",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-077",
+      "mot": "hélianti",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-078",
+      "mot": "duxelles",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-081",
+      "mot": "baghrir",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-086",
+      "mot": "chaptalisation",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-087",
+      "mot": "chichoumeille",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-089",
+      "mot": "botrytisé",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-090",
+      "mot": "mélanoïdine",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-094",
+      "mot": "thixotrope",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-097",
+      "mot": "stracciatella",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-098",
+      "mot": "bibeleskaes",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-099",
+      "mot": "m'hanncha",
+      "niveau": "4e",
+      "palier": 4
+    },
+    {
+      "id": "2026-2027-4e-100",
+      "mot": "cynorrhodon",
+      "niveau": "4e",
+      "palier": 4
+    }
+  ],
+  "homophonesOrAmbiguous": [
+    {
+      "id": "2026-2027-cp-005",
+      "mot": "sel",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cp-006",
+      "mot": "mie",
+      "niveau": "CP",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cp-007",
+      "mot": "bar",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cp-009",
+      "mot": "cru",
+      "niveau": "CP",
+      "nature": "adjectif"
+    },
+    {
+      "id": "2026-2027-cp-015",
+      "mot": "pot",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cp-017",
+      "mot": "pain",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cp-022",
+      "mot": "plat",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cp-023",
+      "mot": "lait",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cp-034",
+      "mot": "glace",
+      "niveau": "CP",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cp-038",
+      "mot": "pâte",
+      "niveau": "CP",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cp-042",
+      "mot": "frais",
+      "niveau": "CP",
+      "nature": "adjectif"
+    },
+    {
+      "id": "2026-2027-cp-052",
+      "mot": "graine",
+      "niveau": "CP",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cp-068",
+      "mot": "pêche",
+      "niveau": "CP",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cp-069",
+      "mot": "thé",
+      "niveau": "CP",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce1-001",
+      "mot": "flan",
+      "niveau": "CE1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce1-002",
+      "mot": "pois",
+      "niveau": "CE1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce1-008",
+      "mot": "moule",
+      "niveau": "CE1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-ce1-012",
+      "mot": "mûre",
+      "niveau": "CE1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-ce1-014",
+      "mot": "veau",
+      "niveau": "CE1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce1-034",
+      "mot": "amande",
+      "niveau": "CE1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-ce1-045",
+      "mot": "verre",
+      "niveau": "CE1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce1-095",
+      "mot": "poêle",
+      "niveau": "CE1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-ce2-029",
+      "mot": "éclair",
+      "niveau": "CE2",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce2-030",
+      "mot": "canapé",
+      "niveau": "CE2",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce2-032",
+      "mot": "marron",
+      "niveau": "CE2",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-ce2-058",
+      "mot": "financier",
+      "niveau": "CE2",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cm1-002",
+      "mot": "farce",
+      "niveau": "CM1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cm1-006",
+      "mot": "opéra",
+      "niveau": "CM1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cm1-036",
+      "mot": "bouchon",
+      "niveau": "CM1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cm1-068",
+      "mot": "religieuse",
+      "niveau": "CM1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cm1-069",
+      "mot": "thym",
+      "niveau": "CM1",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-cm1-081",
+      "mot": "charlotte",
+      "niveau": "CM1",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-cm2-001",
+      "mot": "suer",
+      "niveau": "CM2",
+      "nature": "verbe"
+    },
+    {
+      "id": "2026-2027-cm2-003",
+      "mot": "cèpe",
+      "niveau": "CM2",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-6e-002",
+      "mot": "singer",
+      "niveau": "6e",
+      "nature": "verbe"
+    },
+    {
+      "id": "2026-2027-5e-007",
+      "mot": "câpre",
+      "niveau": "5e",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-5e-008",
+      "mot": "nèfle",
+      "niveau": "5e",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-4e-001",
+      "mot": "pastel",
+      "niveau": "4e",
+      "nature": "nom masculin"
+    },
+    {
+      "id": "2026-2027-4e-031",
+      "mot": "rouille",
+      "niveau": "4e",
+      "nature": "nom féminin"
+    },
+    {
+      "id": "2026-2027-4e-045",
+      "mot": "salmis",
+      "niveau": "4e",
+      "nature": "nom masculin"
+    }
+  ],
+  "pdfNotesPreservedAsIs": [
+    {
+      "id": "2026-2027-ce1-008",
+      "mot": "moule",
+      "note": "Classé « nom féminin » dans le PDF officiel avec la définition « Récipient qui donne sa forme à une préparation. ». Conservé strictement tel quel conformément à la section 2."
+    },
+    {
+      "id": "2026-2027-cm1-068",
+      "mot": "religieuse",
+      "note": "Définition du PDF officiel : « Pâtisserie allongée garnie de crème. ». Conservée strictement telle quelle conformément à la section 2."
+    }
+  ]
+}
